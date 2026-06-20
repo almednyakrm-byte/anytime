@@ -1,0 +1,45 @@
+{
+  "project_type": "dashboard",
+  "modules": [
+    "calendar",
+    "tasks",
+    "reminders",
+    "settings"
+  ],
+  "pages": [
+    "dashboard",
+    "calendar",
+    "tasks_list",
+    "task_details",
+    "reminders_list",
+    "reminder_details",
+    "settings",
+    "login",
+    "register"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "dashboard",
+      "calendar",
+      "tasks_list",
+      "task_details",
+      "reminders_list",
+      "reminder_details",
+      "settings"
+    ],
+    "admin": [
+      "dashboard",
+      "calendar",
+      "tasks_list",
+      "task_details",
+      "reminders_list",
+      "reminder_details",
+      "settings",
+      "users_manage"
+    ]
+  }
+}
